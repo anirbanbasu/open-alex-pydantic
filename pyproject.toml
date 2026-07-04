@@ -22,6 +22,6 @@ dev = [
     "ty>=0.0.55",
 ]
 test = [
-    "coverage>=7.14.3",
+    "coverage>=7.15.0",
     "pytest>=9.1.1",
 ]
